@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">APP12_Preferences</string>
+
+    <!-- Secciones -->
+    <string name="section_enter_data">Ingrese sus datos</string>
+    <string name="section_color">Seleccione un color de fondo</string>
+    <string name="section_data_preview">Vista previa de datos</string>
+
+    <!-- Hints -->
+    <string name="hint_name">Nombre completo</string>
+    <string name="hint_address">Dirección</string>
+    <string name="hint_phone">Número telefónico</string>
+    <string name="hint_postal_code">Código postal</string>
+
+    <!-- Colores -->
+    <string name="color_red">Rojo</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Azul</string>
+    <string name="color_yellow">Amarillo</string>
+
+    <!-- Botones -->
+    <string name="btn_save">Guardar</string>
+    <string name="btn_reset">Resetear</string>
+    <string name="btn_preferences">Preferencias</string>
+
+    <!-- Vista Previa -->
+    <string name="preview_no_data">No hay datos guardados</string>
+    <string name="preview_name">Nombre: %s</string>
+    <string name="preview_address">Dirección: %s</string>
+    <string name="preview_phone">Teléfono: %s</string>
+    <string name="preview_postal_code">Código Postal: %s</string>
+    <string name="preview_color">Color: %s</string>
+
+    <!-- Mensajes -->
+    <string name="msg_saved">Datos guardados correctamente</string>
+    <string name="msg_reset">Todos los datos han sido eliminados</string>
+</resources>

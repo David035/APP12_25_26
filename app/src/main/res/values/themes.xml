@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.APP12_25_26" parent="Theme.Material3.DayNight">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/material_blue</item>
+        <item name="colorSecondary">@color/material_blue</item>
+        <item name="colorTertiary">@color/material_blue</item>
+    </style>
+
+    <style name="Theme.APP12_25_26" parent="Base.Theme.APP12_25_26" />
+</resources>
